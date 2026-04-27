@@ -97,6 +97,17 @@ It does not use:
 - Analytics
 - Tracking code
 
+## Screenshots
+
+![Spotify Control Toolkit settings](screenshots/preview1.jpg)
+
+
+![Blocked songs and artists](screenshots/preview2.jpg)
+
+
+![Right-click block menu](screenshots/preview3.jpg)
+
+
 ## Sponsor
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N0XO52O)
