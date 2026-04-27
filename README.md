@@ -99,13 +99,20 @@ It does not use:
 
 ## Screenshots
 
-![Spotify Control Toolkit settings](screenshots/preview1.jpg)
+## Screenshots
 
+<p align="center">
+  <img src="screenshots/preview1.jpg" alt="Spotify Control Toolkit settings" width="800">
+</p>
 
-![Blocked songs and artists](screenshots/preview2.jpg)
+<p align="center">
+  <img src="screenshots/preview2.jpg" alt="Blocked songs and artists" width="800">
+</p>
 
+<p align="center">
+  <img src="screenshots/preview3.jpg" alt="Right-click block menu" width="800">
+</p>
 
-![Right-click block menu](screenshots/preview3.jpg)
 
 
 ## Sponsor
